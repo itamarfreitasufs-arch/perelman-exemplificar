@@ -28,7 +28,7 @@ Indique as fontes autorizadas. A resposta deve explicitar a passagem, a referên
 
 ## Exemplos e avaliação
 
-[AVALIACAO.md](AVALIACAO.md) registra o que foi exercitado e o que ainda precisa ser validado. Consulte [COMO_USAR.md](COMO_USAR.md) para pedidos prontos e [CHANGELOG.md](CHANGELOG.md) para o histórico de desenvolvimento.
+[AVALIACAO.md](AVALIACAO.md) registra o que foi exercitado e o que ainda precisa ser validado. A [ficha-padrão do ecossistema](docs/ficha-padrao-ecossistema.md) generaliza a estrutura das fichas EX para as demais skills do autor. Consulte [COMO_USAR.md](COMO_USAR.md) para pedidos prontos e [CHANGELOG.md](CHANGELOG.md) para o histórico de desenvolvimento.
 
 ## Autoria e citação
 

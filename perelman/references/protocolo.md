@@ -118,6 +118,27 @@ A grade foi confrontada com três pedidos da conversa de desenvolvimento: susten
 
 A grade mantém dez códigos. EX01 a EX08 e EX10 classificam a função ou a forma de apresentação. EX09 registra uma tarefa de produção pelo aprendiz em campo próprio. Uma atividade pode combinar códigos desde que cada operação seja demonstrada. Parte das âncoras contemporâneas foi conferida por resumo editorial. Para Perelman e Olbrechts-Tyteca, os parágrafos foram localizados pelo sumário e a distinção foi cotejada com uma exposição secundária. O protótipo indica essas remissões para permitir cotejo e revisão. A base retórica antiga desta versão é Aristóteles. Isidoro de Sevilha aparece como referência do procedimento de atribuição da grade de definições, sem figurar como fonte das fórmulas de exemplificação aqui propostas.
 
+### 5.1 Nível de acesso por referência
+
+Acrescentado em 2 de dezembro de 2026, sem alteração das fichas. Valores: integral, trecho localizado, resumo ou sumário, exposição secundária, metadados ou não lido. "Não declarado" indica que a distribuição não registra qual desses valores se aplica e que o campo deve ser preenchido pelo autor; não presume leitura.
+
+| Referência | Fichas | Acesso |
+|---|---|---|
+| Perelman e Olbrechts-Tyteca (1958), §§78–80 | EX01, EX02, EX03 | Sumário e exposição secundária (declarado nesta seção) |
+| Aristóteles, *Retórica*, II, 20 | EX03, EX10 | Não declarado; a ficha remete a tradução online |
+| Hyland (2007) | EX01 | Não declarado; possivelmente resumo editorial |
+| Elgin (2017), cap. 9, sobre Goodman | EX01 | Não declarado; possivelmente resumo editorial |
+| Tennyson e Park (1980) | EX04, EX05 | Não declarado; possivelmente resumo editorial |
+| Gentner, Loewenstein e Thompson (2003) | EX04, EX07 | Não declarado; a ficha remete ao PDF do artigo |
+| Knuth, Zaslavsky e Ellis (2019) | EX06 | Não declarado; possivelmente resumo editorial |
+| Atkinson, Derry, Renkl e Wortham (2000) | EX08 | Não declarado; possivelmente resumo editorial |
+| Watson e Mason (2005), caps. 3 e 5 | EX09 | Não declarado |
+| Zaslavsky (2019) | EX09 | Não declarado; possivelmente resumo editorial |
+| Van Drie e Van Boxtel (2008) | EX10 | Não declarado; possivelmente resumo editorial |
+| Cruz (2024), p. 26, nota 70 | EX10 (exemplo) | Trecho localizado (declarado na ficha) |
+
+"Possivelmente resumo editorial" retoma a frase "parte das âncoras contemporâneas foi conferida por resumo editorial", que não identifica quais. Ao preencher, indicar edição, páginas efetivamente lidas e data.
+
 
 ## 6. Entrada e relatório ao pesquisador
 
