@@ -32,7 +32,7 @@ Indique as fontes autorizadas. A resposta deve explicitar a passagem, a referên
 
 ## Autoria e citação
 
-Consulte [CITATION.cff](CITATION.cff) para citar o protocolo. A licença desta distribuição está pendente de decisão. As referências bibliográficas de terceiros aparecem nas fichas das fórmulas.
+Consulte [CITATION.cff](CITATION.cff) para citar o protocolo. Protocolo e documentação sob CC BY 4.0; a interface (`interface/index.html`) sob MIT. Veja [LICENSE.md](LICENSE.md). As referências bibliográficas de terceiros aparecem nas fichas das fórmulas.
 
 ## Relatar um problema
 
