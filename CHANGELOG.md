@@ -1,5 +1,12 @@
 # Histórico de desenvolvimento
 
+## Não publicado — 2 de dezembro de 2026
+
+Documentação, sem mudança nas fichas EX01–EX10 e sem novos ensaios.
+
+- Acrescenta ao protocolo a seção 5.1, com o nível de acesso a cada referência das fichas. Onde a distribuição não o registrava, o campo fica "não declarado".
+- Acrescenta `docs/ficha-padrao-ecossistema.md`, que generaliza a estrutura das fichas EX como modelo para as demais skills do ecossistema.
+
 ## 0.3.1 — 11 de novembro de 2026 — experimental
 
 Correção editorial, sem mudança nas fichas EX01–EX10 e sem novos ensaios.
