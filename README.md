@@ -4,6 +4,8 @@
 
 Protocolo de **Itamar Freitas**, versão **0.3.1 experimental**, elaborado com assistência de IA. A edição foi publicada originalmente como `0.3`.
 
+Parte do [IAEduca](https://iaeduca.online/), tarefa "Representar".
+
 Perelman ajuda a criar, localizar e avaliar exemplos em textos acadêmicos, aulas e investigações. O nome homenageia Chaïm Perelman. A base retórica é o *Tratado da argumentação*, escrito com Lucie Olbrechts-Tyteca. As fórmulas EX01, EX02 e EX03 preservam o crédito à dupla. Cada ficha identifica suas outras âncoras e as adaptações metodológicas.
 
 ## Uso direto
@@ -24,6 +26,8 @@ Abra [interface/index.html](interface/index.html) em um navegador. A página apr
 
 ## Modo Acervo
 
+**Estado:** a integração com uma base SQLite específica ainda não foi implementada.
+
 Indique as fontes autorizadas. A resposta deve explicitar a passagem, a referência e o alcance da evidência. Se a busca recuperar evidência insuficiente, a devolutiva deve informar esse limite. Uma base SQLite pode ser conectada separadamente quando estiver acessível e tiver esquema conhecido. A integração com uma base específica permanece pendente.
 
 ## Exemplos e avaliação
@@ -32,7 +36,7 @@ Indique as fontes autorizadas. A resposta deve explicitar a passagem, a referên
 
 ## Autoria e citação
 
-Consulte [CITATION.cff](CITATION.cff) para citar o protocolo. A licença desta distribuição está pendente de decisão. As referências bibliográficas de terceiros aparecem nas fichas das fórmulas.
+Consulte [CITATION.cff](CITATION.cff) para citar o protocolo. Protocolo e documentação sob [CC BY 4.0](LICENSE.md): compartilhar e adaptar é permitido com atribuição e indicação de alterações. As referências bibliográficas de terceiros aparecem nas fichas das fórmulas.
 
 ## Relatar um problema
 
